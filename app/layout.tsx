@@ -2,12 +2,12 @@ import type { Metadata } from "next";
 import "./globals.css";
 
 export const metadata: Metadata = {
-    title: "Bank Tizimini Avtomatlashtirish",
-    description: "Bank tizimini avtomatlashtirilgan NEXT.js texnologiyasida yaratilgan zamonaviy app.",
+    title: "Calculator",
+    description: "kalkulyator NEXT.js texnologiyasida yaratilgan App.",
 
     openGraph: {
-        title: "Bank Tizimini Avtomatlashtirish",
-        description: "Bank tizimini avtomatlashtirilgan NEXT.js texnologiyasida yaratilgan zamonaviy app.",
+        title: "Calculator",
+        description: "kalkulyator NEXT.js texnologiyasida yaratilgan App.",
         siteName: "Umidjon team",
         locale: "uz_UZ",
         type: "website",
@@ -15,8 +15,8 @@ export const metadata: Metadata = {
 
     twitter: {
         card: "summary_large_image",
-        title: "Bank Tizimini Avtomatlashtirish",
-        description: "Bank tizimini avtomatlashtirilgan NEXT.js texnologiyasida yaratilgan zamonaviy app.",
+        title: "Calculator",
+        description: "kalkulyator NEXT.js texnologiyasida yaratilgan App.",
     },
 };
 
@@ -26,7 +26,7 @@ export default function RootLayout({
     children: React.ReactNode;
 }>) {
     return (
-        <html lang="uz"> {/* Sayt o'zbekcha bo'lgani uchun lang="uz" qilingani ma'qul */}
+        <html lang="uz">
             <body>{children}</body>
         </html>
     );
